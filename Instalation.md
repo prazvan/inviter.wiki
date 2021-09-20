@@ -21,3 +21,6 @@
 * SPA Application build with vue.js
 * Rest API for processing the files
 * Rest endpoints to fetch the lists.
+
+## TODO:
+* Unit Testing :) - coming up.
